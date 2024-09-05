@@ -32,3 +32,6 @@ CSV comma seperate value
 TSV 띄어쓰기
 
 unveached코드 도달할수없는코드 
+### 파이선 02
+자바와는 다르게 switch while 이없고 증가 감서 연산자가 되지않는다 
+입력값 만약  and 일때 앞에 조건이 틀렸으면 뒤에는 안본다 
