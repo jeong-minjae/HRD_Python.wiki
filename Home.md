@@ -31,6 +31,7 @@ O.O.P object oriented programming
 CSV comma seperate value
 TSV 띄어쓰기
 
+
 unveached코드 도달할수없는코드 
 ### 파이선 02
 자바와는 다르게 switch  do while 문이없고 증가 감서 연산자가 되지않는다 
@@ -68,5 +69,24 @@ while 조건식:
 score =[]o.append
 리스트는 연속적으로 있지는 않다 논리적으로 
 리스트는 데이터를 저장하고자할때 
-가져올ㄸ ㅐget 보낼때는 set 
+가져올때get 보낼때는 set
 
+
+lsit와 range 로  
+
+두리스트를 하나로 합치기 
+
+리스트 요소 삭제 remove
+
+튜플 : 리스트의 형태와 사용법이 거의 유사
+• 튜플이 리스트와 다른 점
+1. 튜플에서는 리스트의 대괄호([ ]) 대신에 소괄호(( ))를 사용
+2. 튜플에서는 리스트와는 달리 요소들의 수정과 추가가 불가
+3. 튜플을 만들때 하나만 만들면 뒤에 컴마를 붙여줘야한다 안하면 딴것으로 인식함
+
+딕셔너리 : 인덱스를 의미하는 '키'와 자료의 내용인 '
+값'을 이용하여 자료를 관리
+
+함수의 4가지 
+1.def()
+consumer 소비자  소비형 함수  public void consumer(int param){}
