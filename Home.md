@@ -91,6 +91,9 @@ lsit와 range 로
 1.def()
 consumer 소비자  소비형 함수  public void consumer(int param){}
 리턴타입이 없는 함수 파이썬에서는 리턴타입이  none인 경우 
+생산형 
+함수형 
+show 
 
 
 
